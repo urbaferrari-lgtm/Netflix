@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section" id="heroSection" style="background-image: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.9) 100%), url('New folder/front.jpg');">
+        <nav class="navbar">
+            <img src="New folder/netflix.png" alt="Netflix" class="logo">
+            <div class="search-container" id="searchBox" style="display: none;">
+                <input type="text" id="movieSearch" placeholder="Search movies...">
+            </div>
+            <div class="nav-buttons">
+                <select class="lang-btn lang-switcher">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                </select>
+                <button class="signin-btn data-translate" data-en="Sign In" data-hi="साइन इन करें">Sign In</button>
+            </div>
+        </nav>
+
+        <div class="hero-content" id="authBox">
+            <h1 class="data-translate" data-en="Unlimited movies, shows, and more" data-hi="अनलिमिटेड फ़िल्में, टीवी शो और बहुत कुछ">Unlimited movies, shows, and more</h1>
+            <p class="subtitle-1 data-translate" data-en="Starts at ₹149. Cancel at any time." data-hi="₹149 से शुरू। जब चाहें कैंसल करें।">Starts at ₹149. Cancel at any time.</p>
+            <p class="subtitle-2 data-translate" data-en="Ready to watch? Enter your email to create or restart your membership." data-hi="देखने के लिए तैयार हैं? अपनी मेंबरशिप बनाने या रीस्टार्ट करने के लिए अपना ईमेल डालें।">Ready to watch? Enter your email to create or restart your membership.</p>
+            <form class="email-signup" id="loginForm">
+                <input type="email" placeholder="Email address" class="email-input" required>
+                <button type="submit"><span class="data-translate" data-en="Get Started" data-hi="शुरू करें">Get Started</span> <span class="arrow">&gt;</span></button>
+            </form>
+        </div>
+    </header>
+
+    <main class="container" id="mainContent" style="display: none;">
+        <section class="trending-section">
+            <h2 id="sectionTitle" class="data-translate" data-en="Trending Now" data-hi="अभी ट्रेंडिंग में है">Trending Now</h2>
+            <div class="slider-wrapper">
+                <button class="slider-arrow left-arrow">&lt;</button>
+                <div class="trending-slider" id="movieSlider"></div>
+                <button class="slider-arrow right-arrow">&gt;</button>
+            </div>
+        </section>
+
+        <section class="reasons-section">
+            <h2 class="data-translate" data-en="More reasons to join" data-hi="शामिल होने क��� और भी कारण">More reasons to join</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <h3 class="data-translate" data-en="Enjoy on your TV" data-hi="अपने टीवी पर आनंद लें">Enjoy on your TV</h3>
+                    <p class="data-translate" data-en="Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more." data-hi="स्मार्ट टीवी, प्लेस्टेशन, एक्सबॉक्स, क्रोमकास्ट, एप्पल टीवी, ब्लू-रे प्लेयर और बहुत कुछ पर देखें।">Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                </div>
+                <div class="reason-card">
+                    <h3 class="data-translate" data-en="Download your shows to watch offline" data-hi="ऑफलाइन देखने के लिए अपने शो डाउनलोड करें">Download your shows to watch offline</h3>
+                    <p class="data-translate" data-en="Save your favourites easily and always have something to watch." data-hi="अपने पसंदीदा को आसानी से सेव करें और हमेशा देखने के लिए कुछ न कुछ रखें।">Save your favourites easily and always have something to watch.</p>
+                </div>
+                <div class="reason-card">
+                    <h3 class="data-translate" data-en="Watch everywhere" data-hi="हर जगह देखें">Watch everywhere</h3>
+                    <p class="data-translate" data-en="Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV." data-hi="अपने फोन, टैबलेट, लैपटॉप और टीवी पर अनलिमिटेड फिल्मेंและ टीवी शो स्ट्रीम करें।">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                </div>
+                <div class="reason-card">
+                    <h3 class="data-translate" data-en="Create profiles for kids" data-hi="बच्चों के लिए प्रोफाइल बनाएं">Create profiles for kids</h3>
+                    <p class="data-translate" data-en="Send kids on adventures with their favourite characters in a space made just for them — free with your membership." data-hi="बच्चों को उनके पसंदीदा किरदारों के साथ एक ऐसी जगह पर रोमांच पर भेजें जो सिर्फ उनके लिए बनाई गई है — आपकी मेंबरशिप के साथ मुफ्त।">Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2 class="data-translate" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header"><span class="data-translate" data-en="What is Netflix?" data-hi="नेटफ्लिक्स क्या है?">What is Netflix?</span><span class="icon">+</span></button>
+                    <div class="accordion-body">
+                        <p class="data-translate" data-en="Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more." data-hi="नेटफ्लिक्स एक स्ट्रीमिंग सेवा है जो विभिन्न प्रकार के पुरस्कार विजेता टीवी शो, फिल्में, एनीमे, डॉक्यूमेंट्री और बहुत कुछ प्रदान करती है।">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header"><span class="data-translate" data-en="How much does Netflix cost?" data-hi="नेटफ्लिक्स की कीमत कितनी है?">How much does Netflix cost?</span><span class="icon">+</span></button>
+                    <div class="accordion-body">
+                        <p class="data-translate" data-en="Plans range from ₹149 to ₹649 a month. No extra costs, no contracts." data-hi="प्लान ₹149 से ₹649 प्रति माह तक हैं। कोई अतिरिक्त लागत नहीं, कोई कॉन्ट्रैक्ट नहीं।">Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p class="footer-top data-translate" data-en="Questions? Call 000-800-919-1694" data-hi="कोई सवाल है? कॉल करें 000-800-919-1694">Questions? Call 000-800-919-1694</p>
+        <div class="footer-links">
+            <ul>
+                <li><a href="#" class="data-translate" data-en="FAQ" data-hi="अक्सर पूछे जाने वाले सवाल">FAQ</a></li>
+                <li><a href="#" class="data-translate" data-en="Ways to Watch" data-hi="देखने के तरीके">Ways to Watch</a></li>
+            </ul>
+            <ul>
+                <li><a href="#" class="data-translate" data-en="Help Centre" data-hi="सहायता केंद्र">Help Centre</a></li>
+                <li><a href="#" class="data-translate" data-en="Terms of Use" data-hi="उपयोग की शर्तें">Terms of Use</a></li>
+            </ul>
+        </div>
+        <select class="lang-btn footer-lang lang-switcher">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+        </select>
+        <p class="footer-country">Netflix India</p>
+    </footer>
+
+    <div id="videoModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); z-index: 1000; justify-content: center; align-items: center;">
+        <span id="closeModal" style="position: absolute; top: 30px; right: 40px; color: white; font-size: 3rem; cursor: pointer; user-select: none;">&times;</span>
+        <div style="width: 80%; max-width: 800px; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; box-shadow: 0 0 20px rgba(229,9,20,0.5);">
+            <iframe id="trailerPlayer" width="100%" height="100%" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
